@@ -18,3 +18,6 @@ if b != 0:
     print(f"División:    {a / b:.2f}")
 else:
     print("División:    no definida (b=0)")
+
+except ValueError:
+print("Valor fuera de rango. Intenta de nuevo.")
